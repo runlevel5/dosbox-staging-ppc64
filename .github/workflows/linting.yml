@@ -27,7 +27,7 @@ jobs:
       # Bump 'version:' to force-invalidate the cache
       - name: Install apt dependencies
         id:   apt_cache
-        uses: awalsh128/cache-apt-pkgs-action@681749ae568c81c2037cb9185e38b709b261bd2f # v1.6.1
+        uses: awalsh128/cache-apt-pkgs-action@e229f87d784465340debff6031d8a0debd72b2ee # v2.0.3
         with:
           packages: python3-setuptools ruby-full appstream-util
           version: "1.0"
